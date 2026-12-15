@@ -14,8 +14,6 @@ A from-scratch x86_64 operating system written in Rust, with its own desktop and
   <img src="./assets/stats.svg" width="100%" alt="CrustOS at a glance: over 510,000 lines, written in Rust, x86_64 with no Linux underneath, runs real Windows programs." />
 </a>
 
-<br /><br />
-
 <a href="https://github.com/JesterlyFella/CrustOS">
   <img src="https://raw.githubusercontent.com/JesterlyFella/CrustOS/main/screenshots/desktop.png" width="100%" alt="The CrustOS desktop" />
 </a>
