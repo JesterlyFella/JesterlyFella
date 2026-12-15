@@ -75,8 +75,7 @@
     <text class="kicker rise" x="72" y="112">PORTLAND, OREGON</text>
     <text class="title rise rise2" x="70" y="186">Hey, I'm <tspan class="accent">Jinx</tspan></text>
     <g class="rise rise3">
-      <text class="sub" x="72" y="232">&gt; I build things from scratch to see how they work.</text>
-      <rect class="cursor" x="731" y="214" width="11" height="22" rx="1"/>
+      <text class="sub" x="72" y="232">&gt; I build things from scratch to see how they work.<tspan class="cursor"> &#9608;</tspan></text>
     </g>
   </g>
   <rect x="0.5" y="0.5" width="1199" height="359" rx="18" fill="none" stroke="#ffb65c" stroke-opacity="0.22"/>
