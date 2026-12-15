@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 170" width="590" height="170" role="img" aria-label="reformed-agent: a Rust port of Hermes Agent that runs without Python or Node.js. Contributor.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1320"/>
+      <stop offset="1" stop-color="#120d16"/>
+    </linearGradient>
+    <style>
+      .name { font: 700 24px "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #fff6e8; }
+      .desc { font: 400 16px "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; fill: #c9b3a8; }
+      .tag { font: 600 13px ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace; fill: #ffb65c; letter-spacing: 1.5px; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="588" height="168" rx="14" fill="url(#bg)" stroke="#ffb65c" stroke-opacity="0.25"/>
+  <rect x="1" y="1" width="5" height="168" rx="2.5" fill="#ffb65c"/>
+  <text class="tag" x="28" y="40">CONTRIBUTOR · RUST</text>
+  <text class="name" x="28" y="76">reformed-agent</text>
+  <text class="desc" x="28" y="108">A Rust port of Hermes Agent that runs</text>
+  <text class="desc" x="28" y="131">without Python or Node.js.</text>
+  <path d="M540 34 l14 14 l-14 14" fill="none" stroke="#ffb65c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

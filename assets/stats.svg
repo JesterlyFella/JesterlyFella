@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="CrustOS at a glance: over 510,000 lines, written in Rust, x86_64 with no Linux underneath, runs real Windows programs.">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1320"/>
+      <stop offset="1" stop-color="#120d16"/>
+    </linearGradient>
+    <linearGradient id="num" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd08a"/>
+      <stop offset="1" stop-color="#f9703e"/>
+    </linearGradient>
+    <style>
+      .big { font: 800 40px "Segoe UI", -apple-system, "Helvetica Neue", Arial, sans-serif; fill: url(#num); letter-spacing: -0.5px; }
+      .lbl { font: 500 16px ui-monospace, SFMono-Regular, "Cascadia Code", Consolas, monospace; fill: #c9b3a8; }
+      .tile { fill: url(#tile); stroke: #ffb65c; stroke-opacity: 0.25; }
+      .bar { fill: #f9703e; }
+      g.t { animation: up .9s cubic-bezier(.2,.7,.2,1) both; }
+      g.t2 { animation-delay: .12s } g.t3 { animation-delay: .24s } g.t4 { animation-delay: .36s }
+      @keyframes up { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: translateY(0) } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+    </style>
+  </defs>
+
+  <g class="t">
+    <rect class="tile" x="1" y="1" width="285" height="148" rx="14"/>
+    <rect class="bar" x="24" y="28" width="28" height="4" rx="2"/>
+    <text class="big" x="24" y="88">510,000+</text>
+    <text class="lbl" x="24" y="120">lines, from scratch</text>
+  </g>
+  <g class="t t2">
+    <rect class="tile" x="305" y="1" width="285" height="148" rx="14"/>
+    <rect class="bar" x="328" y="28" width="28" height="4" rx="2"/>
+    <text class="big" x="328" y="88">Rust</text>
+    <text class="lbl" x="328" y="120">kernel to desktop</text>
+  </g>
+  <g class="t t3">
+    <rect class="tile" x="609" y="1" width="285" height="148" rx="14"/>
+    <rect class="bar" x="632" y="28" width="28" height="4" rx="2"/>
+    <text class="big" x="632" y="88">x86_64</text>
+    <text class="lbl" x="632" y="120">no Linux underneath</text>
+  </g>
+  <g class="t t4">
+    <rect class="tile" x="913" y="1" width="286" height="148" rx="14"/>
+    <rect class="bar" x="936" y="28" width="28" height="4" rx="2"/>
+    <text class="big" x="936" y="88">.exe</text>
+    <text class="lbl" x="936" y="120">runs real Windows apps</text>
+  </g>
+</svg>
