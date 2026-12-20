@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="CrustOS at a glance: over 510,000 lines, written in Rust, x86_64 with no Linux underneath, runs real Windows programs.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="CrustOS at a glance: over 770,000 lines, about 515,000 of them Rust, x86_64 with no Linux underneath, runs real Windows programs.">
   <defs>
     <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#1c1320"/>
@@ -23,8 +23,8 @@
   <g class="t">
     <rect class="tile" x="1" y="1" width="285" height="148" rx="14"/>
     <rect class="bar" x="24" y="28" width="28" height="4" rx="2"/>
-    <text class="big" x="24" y="88">510,000+</text>
-    <text class="lbl" x="24" y="120">lines, from scratch</text>
+    <text class="big" x="24" y="88">770,000+</text>
+    <text class="lbl" x="24" y="120">lines in the repo</text>
   </g>
   <g class="t t2">
     <rect class="tile" x="305" y="1" width="285" height="148" rx="14"/>
